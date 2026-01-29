@@ -1,0 +1,17 @@
+export const WORD_LIST = [
+  "REACT",
+  "TYPESCRIPT",
+  "COMPONENT",
+  "HOOK",
+  "INTERFACE",
+  "VARIABLE",
+  "FUNCTION",
+  "BROWSER",
+  "SERVER",
+  "CLIENT",
+  "FRONTEND",
+  "BACKEND",
+  "LIBRARY",
+  "FRAMEWORK",
+  "DATABASE"
+];

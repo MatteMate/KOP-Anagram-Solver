@@ -1,0 +1,29 @@
+.tile {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  border: 2px solid #646cff;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.2s;
+  box-shadow: 0 4px 0 #535bf2;
+  margin: 5px;
+}
+
+.tile:active {
+  transform: translateY(4px);
+  box-shadow: none;
+}
+
+.selected {
+  background-color: #c9cfff;
+  border-color: #535bf2;
+  transform: translateY(4px);
+  box-shadow: none;
+}

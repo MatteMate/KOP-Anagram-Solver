@@ -1,0 +1,57 @@
+.container {
+  padding: 2rem;
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th, .table td {
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+.table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #444;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.score {
+  font-weight: bold;
+  color: #646cff;
+}
+
+.capitalize {
+  text-transform: capitalize;
+}
+
+.empty {
+  font-style: italic;
+  color: #888;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+}

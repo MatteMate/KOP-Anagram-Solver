@@ -1,0 +1,49 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2rem;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: #333;
+}
+
+.description {
+  font-size: 1.2rem;
+  color: #666;
+  max-width: 500px;
+}
+
+.rules {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.rules ul {
+  padding-left: 20px;
+}
+
+.rules li {
+  margin-bottom: 0.5rem;
+}
+
+.startButton {
+  width: 200px;
+  font-size: 1.2rem;
+}
+
+.settingsSection { margin: 1rem 0; width: 100%; max-width: 400px; }
+
+.inputSection { margin-bottom: 1rem; }
+.nameInput { padding: 10px; font-size: 1.1rem; border-radius: 8px; border: 1px solid #ccc; width: 250px; text-align: center; }
+
+.buttonGroup { display: flex; gap: 1rem; flex-direction: column; width: 250px; }
+.secondaryButton { width: 100%; }
